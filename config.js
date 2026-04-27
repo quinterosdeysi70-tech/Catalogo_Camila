@@ -11,7 +11,7 @@ const SOCIA = {
   // --------------------------------------------------
   // 1. TU NOMBRE COMPLETO (como aparece en el catálogo)
   // --------------------------------------------------
-  nombre: "Camila Tamarez Soliz",
+  nombre: "Camila Tamares Soliz",
 
   // --------------------------------------------------
   // 2. TU FOTO
