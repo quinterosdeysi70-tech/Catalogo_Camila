@@ -11,7 +11,7 @@ const SOCIA = {
   // --------------------------------------------------
   // 1. TU NOMBRE COMPLETO (como aparece en el catálogo)
   // --------------------------------------------------
-  nombre: "Camila Tamara Soliz",
+  nombre: "Camila Tamarez Soliz",
 
   // --------------------------------------------------
   // 2. TU FOTO
@@ -27,7 +27,7 @@ const SOCIA = {
   //    - Abre WhatsApp Business → Herramientas → Link corto
   //    - Copia el link y pégalo aquí
   // --------------------------------------------------
-  whatsapp: "https://wa.link/4dbqw9",
+  whatsapp: "https://wa.link/haef4r",
 
   // --------------------------------------------------
   // 4. TU TIKTOK
